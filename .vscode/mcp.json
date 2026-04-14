@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "screen-control": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "screen-control-mcp/server.py"
+      ]
+    }
+  }
+}

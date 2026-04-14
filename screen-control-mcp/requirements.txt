@@ -1,0 +1,6 @@
+mcp[cli]
+pyautogui
+mss
+pyperclip
+Pillow
+opencv-python
